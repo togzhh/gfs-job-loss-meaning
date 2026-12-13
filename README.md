@@ -15,7 +15,6 @@ Among people who were employed in wave 1, do those who are unemployed and lookin
 - The pooled estimate barely moves when Kenya (28% of all job-loss cases) is removed, when the self-employed are dropped, or when the threshold is lowered to 30 cases.
 - Life purpose, the second outcome, shows the same direction but a smaller size: −0.27 (CI −0.46 to −0.09).
 
-![Forest plot](figures/01_forest_job_loss_meaning.png)
 
 ## What this does not show
 
